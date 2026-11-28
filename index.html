@@ -132,22 +132,41 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
     <div class="cards">
       <article class="card">
-        <div class="thumb"><img src="oncyal.jpg" alt="Capture d'Oncyal 06 : itinéraire calme sur une carte de Nice"></div>
+        <div class="thumb"><img src="oncyal.jpg" alt="Oncyal : un martin-pêcheur posé au bout d'une vague qui s'apaise"></div>
         <div class="body">
           <h3>Oncyal 06</h3>
-          <p>Application de navigation à pied et à vélo qui propose des itinéraires évitant la pollution atmosphérique, lumineuse et sonore dans les Alpes-Maritimes.</p>
-          <div class="tags"><span class="tag">Web</span><span class="tag">JavaScript</span><span class="tag">Cartographie</span></div>
+          <p>Application web qui calcule, rue par rue, l'itinéraire le plus calme à vélo ou à pied : elle évite les rues bruyantes (jour et nuit) et polluées au NO₂, pénalise les carrefours accidentogènes et signale points d'eau, stations de réparation et stationnement vélo. Itinéraires modifiables et colorés selon leur exposition.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">OpenStreetMap</span><span class="tag">Bruit et air</span><span class="tag">PWA</span></div>
           <a class="more" href="https://oncyal.germain-chab.workers.dev/" target="_blank" rel="noopener">Ouvrir l'application →</a>
         </div>
       </article>
 
       <article class="card">
-        <div class="thumb"><img src="air-nice.jpg" alt="Tableau de bord Air Nice : station Nice Aéroport"></div>
+        <div class="thumb"><img src="air.svg" alt="Aperçu de l'application Air autour de moi : O₃, NO₂, PM10 et PM2,5"></div>
         <div class="body">
-          <h3>Air Nice</h3>
-          <p>Site affichant en direct les données de pollution atmosphérique (O₃, NO₂, PM10, PM2,5) d'une station de mesure Atmosud.</p>
-          <div class="tags"><span class="tag">Données ouvertes</span><span class="tag">HTML/CSS/JS</span><span class="tag">Qualité de l'air</span></div>
-          <a class="more" href="https://air-nice.germain-chab.workers.dev/" target="_blank" rel="noopener">Voir le site →</a>
+          <h3>Air autour de moi (PACA)</h3>
+          <p>Application mobile qui affiche, autour de ma position, la mesure la plus proche pour l'O₃, le NO₂, les PM10 et les PM2,5 en région Provence-Alpes-Côte d'Azur. Elle croise stations et micro-stations AtmoSud et capteurs citoyens (NebuleAir, Sensor.Community), avec un indice de fiabilité pour chaque capteur.</p>
+          <div class="tags"><span class="tag">Données ouvertes</span><span class="tag">API</span><span class="tag">HTML/CSS/JS</span><span class="tag">Qualité de l'air</span></div>
+          <a class="more" href="https://air-nice.germain-chab.workers.dev/" target="_blank" rel="noopener">Ouvrir l'application →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="belize.jpg" alt="Carte des annonces Airbnb au Belize : prix médian par cellule de 5 km et distance à la côte" style="object-position:center"></div>
+        <div class="body">
+          <h3>Airbnb au Belize : une économie de la côte et des cayes ?</h3>
+          <p>Carte web interactive : le prix et la nature des annonces Airbnb dépendent-ils de la distance à la côte ? Grille de 5 km (prix médian, densité d'annonces, part de logements entiers) et isolignes de distance à la côte à 1, 5 et 20 km.</p>
+          <div class="tags"><span class="tag">QGIS</span><span class="tag">PyQGIS</span><span class="tag">Leaflet</span><span class="tag">Webmapping</span></div>
+          <a class="more" href="https://germainchabrel.github.io/cartebelize/" target="_blank" rel="noopener">Voir la carte →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="hec-hms.svg" alt="Schéma pluie-débit : hyétogramme et hydrogramme de crue à l'exutoire"></div>
+        <div class="body">
+          <h3>Modélisation pluie-débit d'un bassin versant (HEC-HMS)</h3>
+          <p>Calcul du ruissellement sous HEC-HMS : délimitation des sous-bassins et du réseau à partir d'un MNT, pertes par la méthode SCS Curve Number (raster CN), transformation par hydrogramme unitaire SCS avec temps de réponse calculé par la formule de Kirpich, débit de base par récession, pluie au pas de 15 minutes et hydrogramme de crue à l'exutoire.</p>
+          <div class="tags"><span class="tag">HEC-HMS</span><span class="tag">Hydrologie</span><span class="tag">MNT</span><span class="tag">SCS-CN</span></div>
         </div>
       </article>
 
